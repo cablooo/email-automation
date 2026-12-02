@@ -1,0 +1,60 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Hanken Grotesk', 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'DM Serif Display', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --color-paper: #f7f4ee;
+  --color-card: #fffdf9;
+  --color-navy: #1c2541;
+  --color-navy-soft: #3d4664;
+  --color-muted: #7b7f8c;
+  --color-line: #e6e0d4;
+  --color-post: #c8382b;
+  --color-post-deep: #a62d22;
+  --color-post-wash: #fbe7e4;
+  --color-sage: #2f7a5b;
+  --color-sage-wash: #e3f2ea;
+  --color-amber: #b5760f;
+  --color-amber-wash: #fbf0d9;
+
+  --animate-in: in 0.3s ease both;
+  @keyframes in {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+  }
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-navy);
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    font-family: var(--font-sans);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-post);
+    outline-offset: 2px;
+  }
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+}
+
+/* Airmail stripe used on the header */
+.airmail {
+  background: repeating-linear-gradient(135deg, var(--color-post) 0 12px, var(--color-card) 12px 24px, var(--color-navy) 24px 36px, var(--color-card) 36px 48px);
+}
+
+.thin-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+}
