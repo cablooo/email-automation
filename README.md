@@ -4,7 +4,8 @@ A workflow tool that **triages incoming customer messages and drafts replies wit
 
 The business is the fictional ceramics shop from my [mini-store](https://github.com/cablooo/mini-store) project. The sample inbox has 22 emails, WhatsApp messages and web-form submissions in English and Arabic: order questions, broken items, refunds, wholesale RFQs, a chargeback threat, praise and spam.
 
-**Live demo:** https://cablooo.github.io/mini-store/ is the shop. The inbox tool is at **https://cablooo.github.io/email-automation/**, where the mock engine runs in your browser.
+**Live demo:** https://cablooo.github.io/email-automation/
+The demo uses the mock engine running in your browser, with no API key needed.
 
 ![Inbox with triage](docs/screenshots/inbox.png)
 
